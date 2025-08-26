@@ -1,6 +1,9 @@
 h1, h2, p{
     text-align: center;
 }
+
+/* BAckground image with coffee beans */
+
 body{
       background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
 }
